@@ -1,0 +1,16 @@
+{
+  "status_code": 200,
+  "headers": {
+    "date": "Sat, 05 Dec 2026 01:10:47 GMT",
+    "server": "uvicorn",
+    "content-length": "92",
+    "content-type": "application/json",
+    "x-request-id": "2e3f97df-b5f8-4818-8b28-059bc0cc49ec",
+    "x-process-id": "726ddd78-064d-456f-a0d7-8530778a6c42"
+  },
+  "body": {
+    "account_id": "3900159",
+    "date_opened": "2026-12-05",
+    "message": "Account created successfully"
+  }
+}
