@@ -1,0 +1,14 @@
+{
+  "status_code": 200,
+  "headers": {
+    "date": "Sat, 12 Dec 2026 09:51:34 GMT",
+    "server": "uvicorn",
+    "content-length": "42",
+    "content-type": "application/json",
+    "x-request-id": "fc4208c3-c418-4e42-8133-567eeab5335e",
+    "x-process-id": "87152678-4ede-405a-8c7d-2f57c878d6aa"
+  },
+  "body": {
+    "message": "Account deleted successfully"
+  }
+}
