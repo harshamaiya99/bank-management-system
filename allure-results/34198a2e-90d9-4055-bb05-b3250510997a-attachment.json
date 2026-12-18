@@ -1,0 +1,14 @@
+{
+  "status_code": 200,
+  "headers": {
+    "date": "Fri, 18 Dec 2026 22:17:16 GMT",
+    "server": "uvicorn",
+    "content-length": "42",
+    "content-type": "application/json",
+    "x-request-id": "6cab9089-4e41-48fe-b510-2104940a1409",
+    "x-process-id": "c624b152-f8dc-465a-b567-ea6fdbbfe9b4"
+  },
+  "body": {
+    "message": "Account updated successfully"
+  }
+}
