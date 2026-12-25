@@ -1,0 +1,11 @@
+{
+  "method": "GET",
+  "url": "http://127.0.0.1:9000/accounts/1997195",
+  "headers": {
+    "content-type": "application/json",
+    "accept": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtYW5hZ2VyIiwicm9sZSI6Im1hbmFnZXIiLCJleHAiOjE3OTgyNDE5MTh9.UYrSB5r78wEdpPor5wzNHPSRV6yukauL-tbWBjxIPwM",
+    "X-Process-Id": "9e7bc2db-6b0c-46ea-9cb0-97817190e475"
+  },
+  "payload": null
+}

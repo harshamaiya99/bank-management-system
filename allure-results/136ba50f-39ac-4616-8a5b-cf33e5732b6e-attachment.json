@@ -1,0 +1,11 @@
+{
+  "method": "DELETE",
+  "url": "http://127.0.0.1:9000/accounts/1997195",
+  "headers": {
+    "content-type": "application/json",
+    "accept": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtYW5hZ2VyIiwicm9sZSI6Im1hbmFnZXIiLCJleHAiOjE3OTgyNDE5MTh9.UYrSB5r78wEdpPor5wzNHPSRV6yukauL-tbWBjxIPwM",
+    "X-Process-Id": "ae61d4ff-d157-474c-82f7-746ad75a5c26"
+  },
+  "payload": null
+}
