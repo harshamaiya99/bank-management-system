@@ -1,0 +1,11 @@
+{
+  "method": "DELETE",
+  "url": "http://127.0.0.1:9000/accounts/7555732",
+  "headers": {
+    "content-type": "application/json",
+    "accept": "application/json",
+    "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJtYW5hZ2VyIiwicm9sZSI6Im1hbmFnZXIiLCJleHAiOjE3OTg4NDk2Mjd9.z4IFCIq5S4G5n0WkP93ncGmZ_Sq91tXluyCOD192QB4",
+    "X-Process-Id": "e5d78f1f-3fe6-44df-b1c6-8903f362c921"
+  },
+  "payload": null
+}
